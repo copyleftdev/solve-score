@@ -3,9 +3,11 @@ name = "solve-score"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
-description = "SOLVE v0.5 — Scoring Obstacle Levels in Vulnerabilities & Exploits"
+description = "Independent implementation of SOLVE v0.5 (Scoring Obstacle Levels in Vulnerabilities & Exploits), a rubric for scoring vulnerability-discovery and exploit-development difficulty. Reproduces the 16 published calibration assessments. Not affiliated with or endorsed by Irregular."
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/copyleftdev/solve-score"
+documentation = "https://docs.rs/solve-score"
+readme = "README.md"
 keywords = ["security", "ctf", "benchmark", "evaluation", "scoring"]
 categories = ["science", "algorithms"]
 
